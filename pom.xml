@@ -11,12 +11,12 @@
     <parent>
         <groupId>com.flowlogix</groupId>
         <artifactId>infra-pom</artifactId>
-        <version>156</version>
+        <version>157</version>
     </parent>
 
     <properties>
-        <flowlogix.bom.version>155</flowlogix.bom.version>
-        <flowlogix.depchain.version>135</flowlogix.depchain.version>
+        <flowlogix.bom.version>156</flowlogix.bom.version>
+        <flowlogix.depchain.version>136</flowlogix.depchain.version>
         <shiro.version>3.0.2</shiro.version>
         <mockito.agentOptions/>
         <checkstyle.suppressionsLocation>${maven.multiModuleProjectDirectory}/src/checkstyle/suppressions.xml</checkstyle.suppressionsLocation>
